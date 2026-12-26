@@ -1,0 +1,8 @@
+⚙️ **How do I integrate the model?**
+Simply add the AIRAMReusePredictor.mlmodel file to your project's Resources folder. The PredictorRouter will automatically detect and compile the model for use within your application.
+
+🎯 **What data does the model require?**
+The model expects an MLMultiArray of type Float32 with a size of 22. It provides output either as a direct double for reuse probability or as a dictionary mapping class 1 to the probability score.
+
+🛡️ **How can I test the model safely?**
+Use the built-in shadow mode to run the model alongside your current heuristic. This lets you observe the model's performance while keeping your existing logic as the final authority.

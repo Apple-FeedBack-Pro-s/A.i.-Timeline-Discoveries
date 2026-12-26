@@ -1,0 +1,1 @@
+Developers simply place the model file into the designated Resources folder for automatic detection.
